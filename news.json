@@ -1,0 +1,12 @@
+[
+  {
+    "date": "2026-11-29",
+    "ar": { "title": "بدء التجربة العامة", "text": "السيرفر مفتوح للتجربة العامة. سجّل حسابك من الموقع، نزّل باتش 4.4.0 وادخل. الأحداث: صيد الوحوش كل نص ساعة (5000 CPs للأول)، ساعات السعادة يوميًا 9 بالليل، مهمات الريبورن التاني ومهمات المدن." },
+    "en": { "title": "Public trial is open", "text": "The server is open for the public trial. Register on the website, download patch 4.4.0 and log in. Events: Monster Hunt every 30 minutes (5,000 CPs for the top hunter), daily happy hour at 21:00, second rebirth and city quests." }
+  },
+  {
+    "date": "2026-11-29",
+    "ar": { "title": "باتش الكلينت 4.4.0", "text": "زرار إنشاء حساب والموقع في اللانشر، تعليمات بالعربي، وبصمة SHA-256 للتأكد من التحميل." },
+    "en": { "title": "Client patch 4.4.0", "text": "Create-account and website buttons in the launcher, Arabic instructions, and a SHA-256 checksum to verify the download." }
+  }
+]

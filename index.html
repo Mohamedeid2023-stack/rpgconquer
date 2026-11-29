@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RPG.Conquer - Conquer Online 5017</title>
+<meta name="description" content="RPG.Conquer - classic Conquer Online 5017 private server. Register, download the patch and play.">
+<link rel="icon" href="assets/logo.png">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/config.js"></script>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#home"><img src="assets/logo.png" alt="" width="40" height="40"><span>RPG.Conquer</span></a>
+  <nav>
+    <a href="#register" data-t="nav_register"></a>
+    <a href="#downloads" data-t="nav_downloads"></a>
+    <a href="#guide" data-t="nav_guide"></a>
+    <a href="#news" data-t="nav_news"></a>
+    <a href="#support" data-t="nav_support"></a>
+  </nav>
+  <button id="lang" class="lang" type="button">English</button>
+</header>
+
+<section id="home" class="hero">
+  <div class="hero-in">
+    <svg class="emblem" viewBox="0 0 120 120" aria-hidden="true">
+      <polygon points="60,6 112,60 60,114 8,60" fill="#3a140a" stroke="#f0b95c" stroke-width="3"/>
+      <polygon points="60,20 98,60 60,100 22,60" fill="none" stroke="#f0b95c" stroke-width="1.5" opacity=".7"/>
+      <rect x="57" y="22" width="6" height="62" fill="#f4ead2"/>
+      <rect x="44" y="70" width="32" height="5" rx="2" fill="#f0b95c"/>
+      <rect x="57.5" y="75" width="5" height="16" fill="#8a4a1c"/>
+      <circle cx="60" cy="94" r="4" fill="#f0b95c"/>
+    </svg>
+    <h1>RPG.Conquer</h1>
+    <p class="sub" data-t="hero_sub"></p>
+    <div class="status" id="status">
+      <span class="dot" id="st-dot"></span>
+      <span id="st-text" data-t="status_checking"></span>
+      <span id="st-online" class="muted"></span>
+    </div>
+    <div class="cta">
+      <a class="btn gold" href="#register" data-t="cta_register"></a>
+      <a class="btn" href="#downloads" data-t="cta_download"></a>
+    </div>
+  </div>
+</section>
+
+<main>
+  <section id="register" class="card">
+    <h2 data-t="reg_title"></h2>
+    <p class="muted" data-t="reg_intro"></p>
+    <form id="regform" novalidate autocomplete="off">
+      <label><span data-t="reg_user"></span>
+        <input id="r-user" name="user" inputmode="latin" autocapitalize="none" spellcheck="false" maxlength="15" required>
+        <small data-t="reg_user_hint"></small><small id="r-user-msg" class="msg"></small>
+      </label>
+      <label><span data-t="reg_pass"></span>
+        <input id="r-pass" name="pass" type="password" maxlength="15" required autocomplete="new-password">
+        <small data-t="reg_pass_hint"></small>
+      </label>
+      <label><span data-t="reg_pass2"></span>
+        <input id="r-pass2" name="pass2" type="password" maxlength="15" required autocomplete="new-password">
+      </label>
+      <label class="hp" aria-hidden="true">Website<input id="r-website" tabindex="-1" autocomplete="off"></label>
+      <label class="check"><input id="r-rules" type="checkbox" required> <span data-t="reg_rules"></span></label>
+      <button class="btn gold" id="r-submit" type="submit" data-t="reg_submit"></button>
+      <div id="r-result" class="result" role="status" aria-live="polite"></div>
+    </form>
+  </section>
+
+  <section id="downloads" class="card">
+    <h2 data-t="dl_title"></h2>
+    <div class="dl-grid">
+      <div class="dl">
+        <h3 data-t="dl_patch"></h3>
+        <p><span data-t="dl_version"></span> <b id="p-ver"></b> · <span data-t="dl_date"></span> <b id="p-date"></b> · <span id="p-size"></span></p>
+        <a class="btn gold" id="p-link" href="#" download data-t="dl_patch_btn"></a>
+        <p class="sha"><span>SHA-256</span><code id="p-sha"></code><button type="button" class="mini" id="p-copy" data-t="copy"></button></p>
+      </div>
+      <div class="dl">
+        <h3 data-t="dl_client"></h3>
+        <p id="c-info"></p>
+        <a class="btn" id="c-link" href="#" rel="noopener" data-t="dl_client_btn"></a>
+        <p class="muted" id="c-soon" data-t="dl_client_soon"></p>
+      </div>
+      <div class="dl">
+        <h3 data-t="dl_launcher"></h3>
+        <p class="muted" data-t="dl_launcher_text"></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" class="card">
+    <h2 data-t="guide_title"></h2>
+    <ol class="steps">
+      <li data-t="g1"></li>
+      <li data-t="g2"></li>
+      <li data-t="g3"></li>
+      <li data-t="g4"></li>
+      <li data-t="g5"></li>
+      <li data-t="g6"></li>
+    </ol>
+    <h3 data-t="faq_title"></h3>
+    <details><summary data-t="faq1_q"></summary><p data-t="faq1_a"></p></details>
+    <details><summary data-t="faq2_q"></summary><p data-t="faq2_a"></p></details>
+    <details><summary data-t="faq3_q"></summary><p data-t="faq3_a"></p></details>
+    <details><summary data-t="faq4_q"></summary><p data-t="faq4_a"></p></details>
+  </section>
+
+  <section id="news" class="card">
+    <h2 data-t="news_title"></h2>
+    <div id="news-list"></div>
+  </section>
+
+  <section id="support" class="card">
+    <h2 data-t="sup_title"></h2>
+    <p data-t="sup_text"></p>
+    <ul id="sup-list" class="sup"></ul>
+    <p class="muted" id="sup-none" data-t="sup_none"></p>
+  </section>
+</main>
+
+<footer>
+  <p data-t="footer"></p>
+  <p class="muted small">Conquer Online &copy; TQ Digital Entertainment. Server software based on the COPS v6 Emulator &copy; CptSky (Logik.).</p>
+</footer>
+<script src="assets/app.js"></script>
+</body>
+</html>
