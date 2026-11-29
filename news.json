@@ -1,12 +1,22 @@
 [
   {
     "date": "2026-11-29",
-    "ar": { "title": "بدء التجربة العامة", "text": "السيرفر مفتوح للتجربة العامة. سجّل حسابك من الموقع، نزّل باتش 4.4.0 وادخل. الأحداث: صيد الوحوش كل نص ساعة (5000 CPs للأول)، ساعات السعادة يوميًا 9 بالليل، مهمات الريبورن التاني ومهمات المدن." },
-    "en": { "title": "Public trial is open", "text": "The server is open for the public trial. Register on the website, download patch 4.4.0 and log in. Events: Monster Hunt every 30 minutes (5,000 CPs for the top hunter), daily happy hour at 21:00, second rebirth and city quests." }
+    "ar": { "title": "التجربة العامة مفتوحة", "text": "السيرفر مفتوح للتجربة العامة (Open Beta). اعمل حسابك من الموقع، نزّل باتش 4.4.0 وادخل. ممكن يحصل صيانة أو مسح بيانات قبل الافتتاح الرسمي." },
+    "en": { "title": "The open beta is live", "text": "The server is open for the public beta. Register on the website, download patch 4.4.0 and log in. Maintenance or a data reset can happen before the official launch." }
+  },
+  {
+    "date": "2026-11-29",
+    "ar": { "title": "الـ PackSeller على قد لفلك", "text": "الـ PackSeller في تون سيتي بقى يبيع لكل لاعب عدة Super +12 بالجيمز يقدر يلبسها في لفله دلوقتي." },
+    "en": { "title": "PackSeller gear fits your level", "text": "The PackSeller in Twin City now sells Super +12 sets with gems that you can wear at your current level." }
   },
   {
     "date": "2026-11-29",
     "ar": { "title": "باتش الكلينت 4.4.0", "text": "زرار إنشاء حساب والموقع في اللانشر، تعليمات بالعربي، وبصمة SHA-256 للتأكد من التحميل." },
-    "en": { "title": "Client patch 4.4.0", "text": "Create-account and website buttons in the launcher, Arabic instructions, and a SHA-256 checksum to verify the download." }
+    "en": { "title": "Client patch 4.4.0", "text": "Create-account and website buttons in the launcher, Arabic instructions and a SHA-256 checksum to verify the download." }
+  },
+  {
+    "date": "2026-11-29",
+    "ar": { "title": "صيد الوحوش كل نص ساعة", "text": "كل نص ساعة بيبدأ صيد وحوش لمدة 15 دقيقة، وأكتر واحد يقتل وحوش يكسب 5,000 CPs. آخر بطل: Mohaa بـ 369 وحش." },
+    "en": { "title": "Monster Hunt every 30 minutes", "text": "Every 30 minutes a 15-minute Monster Hunt starts; the top hunter wins 5,000 CPs. Last champion: Mohaa with 369 kills." }
   }
 ]

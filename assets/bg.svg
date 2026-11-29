@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <!-- RPG.Conquer original artwork: dusk over a walled eastern city. Made for this site. -->
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0b0612"/>
+      <stop offset=".45" stop-color="#2a1020"/>
+      <stop offset=".75" stop-color="#6a2a18"/>
+      <stop offset="1" stop-color="#c0662a"/>
+    </linearGradient>
+    <radialGradient id="sun" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#ffe7a8"/>
+      <stop offset=".35" stop-color="#ffb85a" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#ff7a2a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="mist" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d98a4a" stop-opacity="0"/>
+      <stop offset="1" stop-color="#d98a4a" stop-opacity=".35"/>
+    </linearGradient>
+    <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1a0b07"/>
+      <stop offset="1" stop-color="#080303"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#sky)"/>
+  <!-- stars -->
+  <g fill="#ffe9c0" opacity=".7">
+    <circle cx="120" cy="80" r="1.4"/><circle cx="260" cy="150" r="1"/><circle cx="400" cy="60" r="1.6"/><circle cx="560" cy="120" r="1"/>
+    <circle cx="700" cy="40" r="1.2"/><circle cx="930" cy="90" r="1.5"/><circle cx="1080" cy="50" r="1"/><circle cx="1220" cy="130" r="1.3"/>
+    <circle cx="1350" cy="70" r="1.7"/><circle cx="1500" cy="140" r="1"/><circle cx="1460" cy="30" r="1.2"/><circle cx="820" cy="160" r=".9"/>
+    <circle cx="40" cy="200" r="1"/><circle cx="1570" cy="230" r="1.1"/><circle cx="640" cy="210" r=".8"/>
+  </g>
+  <circle cx="1120" cy="560" r="260" fill="url(#sun)"/>
+  <!-- far mountains -->
+  <path d="M0 560 L120 470 L210 520 L330 410 L460 520 L560 450 L690 540 L800 470 L930 560 L1060 440 L1180 530 L1300 430 L1430 520 L1600 450 L1600 900 L0 900Z" fill="#3a1714" opacity=".75"/>
+  <path d="M0 620 L160 540 L300 600 L420 530 L560 610 L700 560 L860 630 L990 560 L1150 640 L1290 570 L1450 630 L1600 580 L1600 900 L0 900Z" fill="#2a100d" opacity=".9"/>
+  <rect y="560" width="1600" height="200" fill="url(#mist)"/>
+  <!-- city wall and gate towers -->
+  <g fill="#120705">
+    <path d="M0 700 L1600 700 L1600 900 L0 900Z"/>
+    <g>
+      <rect x="0" y="680" width="1600" height="24"/>
+      <g id="crenel"><rect x="0" y="668" width="22" height="14"/></g>
+      <use href="#crenel" x="44"/><use href="#crenel" x="88"/><use href="#crenel" x="132"/><use href="#crenel" x="176"/><use href="#crenel" x="220"/>
+      <use href="#crenel" x="264"/><use href="#crenel" x="308"/><use href="#crenel" x="352"/><use href="#crenel" x="396"/><use href="#crenel" x="440"/>
+      <use href="#crenel" x="1100"/><use href="#crenel" x="1144"/><use href="#crenel" x="1188"/><use href="#crenel" x="1232"/><use href="#crenel" x="1276"/>
+      <use href="#crenel" x="1320"/><use href="#crenel" x="1364"/><use href="#crenel" x="1408"/><use href="#crenel" x="1452"/><use href="#crenel" x="1496"/><use href="#crenel" x="1540"/>
+    </g>
+    <!-- main gate pagoda -->
+    <g transform="translate(800 0)">
+      <rect x="-230" y="600" width="460" height="110"/>
+      <path d="M-280 600 Q-200 590 -150 560 L150 560 Q200 590 280 600 Z"/>
+      <rect x="-150" y="520" width="300" height="44"/>
+      <path d="M-220 525 Q-160 515 -120 488 L120 488 Q160 515 220 525 Z"/>
+      <rect x="-100" y="456" width="200" height="36"/>
+      <path d="M-160 460 Q-110 450 -80 420 L80 420 Q110 450 160 460 Z"/>
+      <rect x="-6" y="392" width="12" height="30"/>
+      <path d="M-60 710 L-60 640 Q0 600 60 640 L60 710Z" fill="#2b120a"/>
+    </g>
+    <!-- side towers -->
+    <g transform="translate(420 0)"><rect x="-60" y="600" width="120" height="110"/><path d="M-90 604 Q-50 596 -36 572 L36 572 Q50 596 90 604Z"/><rect x="-36" y="540" width="72" height="34"/><path d="M-60 544 Q-30 536 -20 514 L20 514 Q30 536 60 544Z"/></g>
+    <g transform="translate(1180 0)"><rect x="-60" y="600" width="120" height="110"/><path d="M-90 604 Q-50 596 -36 572 L36 572 Q50 596 90 604Z"/><rect x="-36" y="540" width="72" height="34"/><path d="M-60 544 Q-30 536 -20 514 L20 514 Q30 536 60 544Z"/></g>
+  </g>
+  <!-- lanterns -->
+  <g fill="#ffb24a">
+    <circle cx="740" cy="578" r="5"/><circle cx="860" cy="578" r="5"/><circle cx="400" cy="590" r="4"/><circle cx="1200" cy="590" r="4"/>
+    <rect x="785" y="530" width="30" height="16" rx="3" opacity=".8"/>
+  </g>
+  <g fill="#ffb24a" opacity=".25"><circle cx="740" cy="578" r="16"/><circle cx="860" cy="578" r="16"/><circle cx="400" cy="590" r="12"/><circle cx="1200" cy="590" r="12"/></g>
+  <rect y="700" width="1600" height="200" fill="url(#ground)"/>
+</svg>

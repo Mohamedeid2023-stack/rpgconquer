@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- RPG.Conquer crest - original artwork -->
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff0b8"/><stop offset=".5" stop-color="#e8b04e"/><stop offset="1" stop-color="#8a5418"/></linearGradient>
+    <linearGradient id="r" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8e2418"/><stop offset="1" stop-color="#3c0c08"/></linearGradient>
+    <linearGradient id="s" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#cfd6de"/><stop offset=".5" stop-color="#ffffff"/><stop offset="1" stop-color="#9aa3ad"/></linearGradient>
+  </defs>
+  <!-- wings -->
+  <g fill="url(#g)" stroke="#5a3410" stroke-width="2">
+    <path d="M70 92 C40 70 18 74 6 58 C16 92 34 106 64 112 C40 112 24 118 12 112 C28 132 50 132 70 124Z"/>
+    <path d="M130 92 C160 70 182 74 194 58 C184 92 166 106 136 112 C160 112 176 118 188 112 C172 132 150 132 130 124Z"/>
+  </g>
+  <!-- crossed swords -->
+  <g stroke="#3a2208" stroke-width="2">
+    <path d="M52 40 L148 150 L142 156 L46 46Z" fill="url(#s)"/>
+    <path d="M148 40 L52 150 L58 156 L154 46Z" fill="url(#s)"/>
+    <rect x="134" y="146" width="26" height="7" rx="2" transform="rotate(41 147 150)" fill="url(#g)"/>
+    <rect x="40" y="146" width="26" height="7" rx="2" transform="rotate(-41 53 150)" fill="url(#g)"/>
+  </g>
+  <!-- shield -->
+  <path d="M100 32 L150 50 L146 112 C142 140 122 160 100 172 C78 160 58 140 54 112 L50 50Z" fill="url(#r)" stroke="url(#g)" stroke-width="7"/>
+  <path d="M100 46 L138 60 L135 110 C132 132 117 148 100 158 C83 148 68 132 65 110 L62 60Z" fill="none" stroke="#e8b04e" stroke-width="1.5" opacity=".7"/>
+  <!-- monogram -->
+  <text x="100" y="126" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="58" fill="url(#g)" stroke="#3a1206" stroke-width="1.5">R</text>
+  <circle cx="100" cy="38" r="7" fill="url(#g)" stroke="#5a3410" stroke-width="1.5"/>
+</svg>

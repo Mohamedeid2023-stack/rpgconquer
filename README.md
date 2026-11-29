@@ -1,11 +1,25 @@
-# RPG.Conquer website
+# RPG.Conquer website (GitHub Pages)
 
-Static website (GitHub Pages) for the RPG.Conquer Conquer Online 5017 server: account registration, downloads,
-install guide, news and support. Arabic and English.
+Arabic / English site for the RPG.Conquer Conquer Online 5017 server. Static files only; registration, live status and
+rankings come from the game server over HTTPS (`apiBase` in `assets/config.js`).
 
-- `assets/config.js` - API address, patch version/date/size/SHA-256, client download link, support contacts.
-- `news.json` - news items (`ar` and `en`).
-- `downloads/` - the client patch ZIP and `SHA256SUMS.txt`.
+| Page | File |
+|---|---|
+| Home | `index.html` |
+| Register | `register.html` |
+| Downloads | `downloads.html` |
+| Getting started | `guide.html` |
+| Classes, systems, events | `world.html` |
+| News, rankings, status | `news.html` |
+| Support, rules, privacy | `support.html` |
 
-Registration and the live server status are served over HTTPS by RpgWeb on the game server (`apiBase`);
-this site never stores passwords. Accounts are created only by the server.
+## Everyday edits
+- **News:** add an item at the top of `news.json` (`date`, `ar` and `en` with `title` and `text`).
+- **Links, versions, schedule, launch date, screenshots, support links:** `assets/config.js`
+  (`client.url`, `patch.*`, `schedule`, `launch` for the countdown, `screenshots`, `support`).
+- **Texts:** `assets/i18n.js` (`ar` and `en` blocks, same keys).
+- **New patch:** put the ZIP in `downloads/`, update `patch.version/date/size/sha256` and `downloads/SHA256SUMS.txt`.
+
+Look: `assets/site.css`, background `assets/bg.svg`, crest `assets/crest.svg` (original artwork), fonts Cairo and
+Cinzel (SIL Open Font License, `assets/fonts`). Banners: `assets/banner-*.png`.
+No cookies, ads or trackers; only the language choice is stored in the browser.
