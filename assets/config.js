@@ -11,14 +11,14 @@ window.RPG_CONFIG = {
   server: { name: "RPG.Conquer", version: "2.3.1-trial", ip: "188.191.96.70", loginPort: 9958, client: "Conquer Online 5017" },
 
   patch: {
-    version: "4.4.0",
-    date: "2026-11-29",
-    file: "downloads/RPG.Conquer-Client-Patch-v4.4.0.zip",
-    size: "632 KB",
-    sha256: "0032c30d5f4eadaaac2982a7d10d6db9d0802bdb1272d7972b6deaec2d4f6218"
+    version: "4.5.0",
+    date: "2026-11-30",
+    file: "downloads/RPG.Conquer-Client-Patch-v4.5.0.zip",
+    size: "634 KB",
+    sha256: "0170ccb0368d06156b4a259dadf09abf5a2068f7d18a1a5ecf6cf79cf45caa4f"
   },
   // the launcher is inside the patch (RPG.Conquer.bat -> RPGLauncher.ps1)
-  launcher: { version: "4.4.0", file: "RPG.Conquer.bat" },
+  launcher: { version: "4.5.0", file: "RPG.Conquer.bat" },
   // full 5017 client: leave url empty until the upload link is ready ("coming soon" is shown)
   client: { url: "", version: "5017", date: "", size: "" },
 
