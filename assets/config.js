@@ -18,8 +18,8 @@ window.RPG_CONFIG = {
     size: "629 KB",
     sha256: "9aba552f56b2be380c73b8a7fdd769e508ec83174b4e6b25722c9d499d14a5df"
   },
-  // the launcher is inside the patch (RPG.Conquer.bat -> RPGLauncher.ps1)
-  launcher: { version: "4.6.0", file: "RPG.Conquer.bat" },
+  // the launcher is inside the patch: RPG.Conquer-Setup.exe installs it as RPG.Conquer.exe + Play.exe + desktop shortcut
+  launcher: { version: "4.7.0", file: "RPG.Conquer-Setup.exe" },
   // full 5017 client: leave url empty until the upload link is ready ("coming soon" is shown)
   client: { url: "", version: "5017", date: "", size: "" },
 
