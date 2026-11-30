@@ -1,10 +1,15 @@
-# RPG.Conquer website (GitHub Pages)
+# RPG.Conquer website
+
+Main address: **https://rpgconquer.duckdns.org/** (free DuckDNS domain, served by RpgWeb on the game server from
+`C:\COPSv6\web`, a copy of this repo). Landing page: **https://rpgconquer.duckdns.org/play.html**.
+This GitHub Pages copy is a mirror; both call the API on the domain, so the server IP is not shown anywhere.
 
 Arabic / English site for the RPG.Conquer Conquer Online 5017 server. Static files only; registration, live status and
 rankings come from the game server over HTTPS (`apiBase` in `assets/config.js`).
 
 | Page | File |
 |---|---|
+| Landing page (sign-up) | `play.html` |
 | Home | `index.html` |
 | Register | `register.html` |
 | Downloads | `downloads.html` |

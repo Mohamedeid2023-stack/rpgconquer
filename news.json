@@ -2,6 +2,17 @@
   {
     "date": "2026-11-30",
     "ar": {
+      "title": "عنوان جديد للموقع + باتش 4.6.0",
+      "text": "الموقع والتسجيل بقوا على عنوان ثابت: rpgconquer.duckdns.org. نزّل باتش 4.6.0 عشان اللانشر يعمل الحسابات ويفتح الموقع على العنوان الجديد. الحسابات القديمة شغالة زي ما هي."
+    },
+    "en": {
+      "title": "New website address + patch 4.6.0",
+      "text": "The website and registration now live at a fixed address: rpgconquer.duckdns.org. Get patch 4.6.0 so the launcher creates accounts and opens the website on the new address. Existing accounts keep working."
+    }
+  },
+  {
+    "date": "2026-11-30",
+    "ar": {
       "title": "باتش 4.5.0 + ساحة الحروب ودعوات الأحداث",
       "text": "اعمل حسابك من اللانشر على طول، ولما تقفل اللعبة الموقع بيفتح على آخر الأخبار. في تون سيتي: ساحة الحروب في الغرب فيها EventHerald وTournamentMaster، وصف الكويستات في الشمال، والمحلات بعيد عن نقطة الدخول. قبل حرب الجيلدات وبطولة PK بتوصلك دعوة دخول وتنبيه قبلها بـ 5 دقايق ودقيقة."
     },

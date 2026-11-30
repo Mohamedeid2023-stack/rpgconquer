@@ -1,1 +1,1 @@
-0170ccb0368d06156b4a259dadf09abf5a2068f7d18a1a5ecf6cf79cf45caa4f  RPG.Conquer-Client-Patch-v4.5.0.zip
+9aba552f56b2be380c73b8a7fdd769e508ec83174b4e6b25722c9d499d14a5df  RPG.Conquer-Client-Patch-v4.6.0.zip

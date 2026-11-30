@@ -1,6 +1,11 @@
 // RPG.Conquer website texts - Arabic (ar) and English (en). Values may contain simple HTML.
 window.RPG_I18N = {
   ar: {
+    title_play: "العب RPG.Conquer - كونكر كلاسيك 5017 | سجّل مجاناً",
+    play_lead: "كونكر أونلاين زي ما اتعودت عليه على باتش 5017. اعمل حسابك هنا في أقل من دقيقة، نزّل الباتش، وادخل العب.",
+    play_reg_title: "اعمل حسابك دلوقتي", play_reg_note: "مجاني تماماً، ومن غير إيميل.",
+    play_next_title: "بعد ما تعمل الحساب", play_next1: "نزّل <a href=downloads.html>الكلينت والباتش</a> وفك الباتش جوه فولدر اللعبة.", play_next2: "شغّل <code>RPG.Conquer.bat</code>، أو اعمل حساب جديد من اللانشر نفسه.", play_next3: "ادخل باسم الحساب والباسورد، وهتلاقي هدية البداية مستنياك في تون سيتي.",
+    play_why_title: "ليه RPG.Conquer؟", play_more: "اعرف أكتر عن السيرفر",
     title_home: "RPG.Conquer - كونكر أونلاين كلاسيك 5017", title_register: "إنشاء حساب - RPG.Conquer", title_downloads: "التحميل - RPG.Conquer",
     title_guide: "دليل البداية - RPG.Conquer", title_world: "الفئات والأنظمة والأحداث - RPG.Conquer", title_news: "الأخبار والترتيب - RPG.Conquer", title_support: "الدعم والقواعد والخصوصية - RPG.Conquer",
     nav_home: "الرئيسية", nav_register: "إنشاء حساب", nav_downloads: "التحميل", nav_guide: "دليل البداية", nav_world: "الفئات والأحداث", nav_news: "الأخبار والترتيب", nav_support: "الدعم",
@@ -86,6 +91,11 @@ window.RPG_I18N = {
     footer: "RPG.Conquer سيرفر خاص غير تجاري للهواة. Conquer Online وملفات الكلينت ملك TQ Digital Entertainment. السيرفر مبني على COPS v6 Emulator لـ CptSky."
   },
   en: {
+    title_play: "Play RPG.Conquer - Classic Conquer 5017 | Free sign-up",
+    play_lead: "Conquer Online the way you remember it, on patch 5017. Create your account here in under a minute, download the patch and play.",
+    play_reg_title: "Create your account now", play_reg_note: "Completely free, no e-mail needed.",
+    play_next_title: "After you sign up", play_next1: "Download the <a href=downloads.html>client and patch</a> and unzip the patch into the game folder.", play_next2: "Run <code>RPG.Conquer.bat</code> - you can also create accounts right in the launcher.", play_next3: "Log in with your account name and password - your starter gift is waiting in Twin City.",
+    play_why_title: "Why RPG.Conquer?", play_more: "Learn more about the server",
     title_home: "RPG.Conquer - Classic Conquer Online 5017", title_register: "Register - RPG.Conquer", title_downloads: "Downloads - RPG.Conquer",
     title_guide: "Getting started - RPG.Conquer", title_world: "Classes, systems & events - RPG.Conquer", title_news: "News & rankings - RPG.Conquer", title_support: "Support, rules & privacy - RPG.Conquer",
     nav_home: "Home", nav_register: "Register", nav_downloads: "Downloads", nav_guide: "Getting started", nav_world: "Classes & events", nav_news: "News & rankings", nav_support: "Support",

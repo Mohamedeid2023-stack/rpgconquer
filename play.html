@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Play RPG.Conquer - Classic 5017</title>
+<meta name="description" content="RPG.Conquer - classic Conquer Online 5017 private server. Open Beta. Register, download the patch and play.">
+<meta property="og:title" content="RPG.Conquer - Classic 5017">
+<meta property="og:description" content="Classic Conquer Online 5017 - Open Beta. Register, download and play.">
+<meta property="og:image" content="https://rpgconquer.duckdns.org/assets/banner-1200x630-en.png">
+<meta name="theme-color" content="#120c09">
+<link rel="icon" href="assets/crest.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/cairo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+<script src="assets/config.js"></script><script src="assets/i18n.js"></script>
+<link rel="canonical" href="https://rpgconquer.duckdns.org/play.html">
+<style>
+.play-hero{padding:40px 16px 10px}.play-hero .crest{width:110px;height:110px}
+.why{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.after{margin-top:18px}
+</style>
+</head>
+<body data-page="play">
+<header class="bar" id="bar"></header>
+<section class="hero play-hero">
+  <img class="crest" src="assets/crest.svg" alt="RPG.Conquer" width="110" height="110">
+  <h1>RPG.Conquer</h1>
+  <div class="tag">CLASSIC 5017</div>
+  <div class="badge" id="phase"></div>
+  <p class="lead" data-t="play_lead"></p>
+  <div class="statusbox"><span class="dot" id="sdot"></span><span id="stxt"></span></div>
+</section>
+<main>
+  <div class="two">
+    <section class="frame" id="register">
+      <h2 data-t="play_reg_title"></h2>
+      <p class="muted" data-t="play_reg_note"></p>
+      <form id="regform" class="reg" novalidate autocomplete="off">
+        <label><span data-t="reg_user"></span><input id="r-user" name="user" autocapitalize="none" spellcheck="false" maxlength="15" required>
+          <small data-t="reg_user_hint"></small><small id="r-user-msg" class="msg"></small></label>
+        <label><span data-t="reg_pass"></span><input id="r-pass" name="pass" type="password" maxlength="15" required autocomplete="new-password"><small data-t="reg_pass_hint"></small></label>
+        <label><span data-t="reg_pass2"></span><input id="r-pass2" name="pass2" type="password" maxlength="15" required autocomplete="new-password"></label>
+        <label class="hp" aria-hidden="true">Website<input id="r-website" tabindex="-1" autocomplete="off"></label>
+        <label class="check"><input id="r-rules" type="checkbox" required> <span data-t="reg_rules"></span></label>
+        <button class="btn gold big" id="r-submit" type="submit" data-t="reg_submit"></button>
+        <div id="r-result" class="result" role="status" aria-live="polite"></div>
+      </form>
+    </section>
+    <aside class="frame">
+      <h2 data-t="play_next_title"></h2>
+      <ol class="steps"><li data-t="play_next1"></li><li data-t="play_next2"></li><li data-t="play_next3"></li></ol>
+      <p class="center after"><a class="btn red big" href="downloads.html" data-t="btn_download"></a></p>
+    </aside>
+  </div>
+  <section class="frame">
+    <h2 data-t="play_why_title"></h2>
+    <div class="why">
+      <div class="card"><h3 data-t="f_cps"></h3><p data-t="f_cps_t"></p></div>
+      <div class="card"><h3 data-t="f_start"></h3><p data-t="f_start_t"></p></div>
+      <div class="card"><h3 data-t="f_hunt"></h3><p data-t="f_hunt_t"></p></div>
+      <div class="card"><h3 data-t="f_gw"></h3><p data-t="f_gw_t"></p></div>
+    </div>
+    <p class="center" style="margin-top:18px"><a class="btn" href="index.html" data-t="play_more"></a></p>
+  </section>
+  <p class="muted small center" data-t="beta_note" id="betaNote"></p>
+</main>
+<footer class="foot" id="foot"></footer>
+<script src="assets/site.js"></script>
+</body>
+</html>
