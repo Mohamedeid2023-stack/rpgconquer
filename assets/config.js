@@ -20,8 +20,9 @@ window.RPG_CONFIG = {
   },
   // the launcher is inside the patch: RPG.Conquer-Setup.exe installs it as RPG.Conquer.exe + Play.exe + desktop shortcut
   launcher: { version: "4.7.0", file: "RPG.Conquer-Setup.exe" },
-  // full 5017 client: leave url empty until the upload link is ready ("coming soon" is shown)
-  client: { url: "", version: "5017", date: "", size: "" },
+  // full client = original 5017 client (scanned, version.dat 5017) + our patch, built by tools\build-full-client.ps1, served by RpgWeb from release\
+  client: { url: "https://rpgconquer.duckdns.org/download/RPG.Conquer-Full-Client-5017.zip", version: "5017", date: "2026-11-30", size: "399 MB",
+            sha256: "4261fc478a958d8b1c6a34652468335d9806b2bb7e86d0376462c3a2278c1eed" },
 
   // events: times in "timezone"; every = minutes between starts (from midnight, + offset), times = fixed list
   schedule: [

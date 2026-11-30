@@ -87,6 +87,8 @@
       $("l-ver").textContent = (C.launcher || {}).version || p.version;
       if (c.url) { $("c-link").href = c.url; $("c-link").classList.remove("disabled"); $("c-soon").style.display = "none"; $("c-info").textContent = [c.version, c.date, c.size].filter(Boolean).join(" · "); }
       else { $("c-link").classList.add("disabled"); $("c-link").removeAttribute("href"); $("c-soon").style.display = ""; $("c-info").textContent = "Conquer Online " + (c.version || "5017"); }
+      if ($("c-note")) $("c-note").style.display = c.url ? "" : "none";
+      if ($("c-shabox")) { $("c-shabox").style.display = c.sha256 ? "" : "none"; $("c-sha").textContent = c.sha256 || ""; }
     }
     var dl = document.querySelectorAll("[data-patch]");
     for (var i = 0; i < dl.length; i++) dl[i].href = (C.patch || {}).file || "downloads.html";

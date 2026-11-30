@@ -2,6 +2,17 @@
   {
     "date": "2026-11-30",
     "ar": {
+      "title": "الكلينت الكامل نزل على الموقع",
+      "text": "نزّل الكلينت الكامل من صفحة التحميل (5017 + باتش RPG.Conquer متركّب فيه)، فكه في فولدر لوحده وشغّل Play.exe على طول. الملف اتفحص بـ Windows Defender ومفيهوش فيروسات، وبصمته SHA-256 موجودة في صفحة التحميل."
+    },
+    "en": {
+      "title": "Full client download is live",
+      "text": "Download the full client from Downloads (5017 with the RPG.Conquer patch already installed), extract it to its own folder and run Play.exe. The file was scanned with Windows Defender (clean); its SHA-256 is on the Downloads page."
+    }
+  },
+  {
+    "date": "2026-11-30",
+    "ar": {
       "title": "التجربة العامة بدأت + لانشر RPG.Conquer الجديد (باتش 4.7.0)",
       "text": "نزّل باتش 4.7.0 وفكه جوه فولدر الكلينت، وشغّل RPG.Conquer-Setup.exe مرة واحدة. بعدها العب من أيقونة RPG.Conquer على سطح المكتب أو Play.exe. اللانشر بيوريك حالة السيرفر وعدد اللاعيبة والأخبار، وبتعمل منه حسابك. ملفات الـ bat القديمة اتشالت."
     },
