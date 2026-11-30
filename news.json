@@ -2,6 +2,17 @@
   {
     "date": "2026-11-30",
     "ar": {
+      "title": "التجربة العامة بدأت + لانشر RPG.Conquer الجديد (باتش 4.7.0)",
+      "text": "نزّل باتش 4.7.0 وفكه جوه فولدر الكلينت، وشغّل RPG.Conquer-Setup.exe مرة واحدة. بعدها العب من أيقونة RPG.Conquer على سطح المكتب أو Play.exe. اللانشر بيوريك حالة السيرفر وعدد اللاعيبة والأخبار، وبتعمل منه حسابك. ملفات الـ bat القديمة اتشالت."
+    },
+    "en": {
+      "title": "Open Beta is live + new RPG.Conquer launcher (patch 4.7.0)",
+      "text": "Download patch 4.7.0, extract it into the client folder and run RPG.Conquer-Setup.exe once. Then play from the RPG.Conquer icon on your desktop or Play.exe. The launcher shows the server status, players online and news, and creates accounts. The old .bat files are gone."
+    }
+  },
+  {
+    "date": "2026-11-30",
+    "ar": {
       "title": "عنوان جديد للموقع + باتش 4.6.0",
       "text": "الموقع والتسجيل بقوا على عنوان ثابت: rpgconquer.duckdns.org. نزّل باتش 4.6.0 عشان اللانشر يعمل الحسابات ويفتح الموقع على العنوان الجديد. الحسابات القديمة شغالة زي ما هي."
     },

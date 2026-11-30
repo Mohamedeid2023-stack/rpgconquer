@@ -12,11 +12,11 @@ window.RPG_CONFIG = {
   server: { name: "RPG.Conquer", version: "2.4.0-trial", loginPort: 9958, client: "Conquer Online 5017" },
 
   patch: {
-    version: "4.6.0",
+    version: "4.7.0",
     date: "2026-11-30",
-    file: "downloads/RPG.Conquer-Client-Patch-v4.6.0.zip",
-    size: "629 KB",
-    sha256: "9aba552f56b2be380c73b8a7fdd769e508ec83174b4e6b25722c9d499d14a5df"
+    file: "downloads/RPG.Conquer-Client-Patch-v4.7.0.zip",
+    size: "816 KB",
+    sha256: "c9535f8df911ce70579ebf2ce1e7b5a1ec506eb5c378f53c76ab00202554fa07"
   },
   // the launcher is inside the patch: RPG.Conquer-Setup.exe installs it as RPG.Conquer.exe + Play.exe + desktop shortcut
   launcher: { version: "4.7.0", file: "RPG.Conquer-Setup.exe" },
